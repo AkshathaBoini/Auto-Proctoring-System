@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+face_landmarker.task
+test.py
